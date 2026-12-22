@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.0.0",
-    "generatedAt": "2026-12-11T05:41:50.989134545Z",
+    "version": "1.1.0",
+    "generatedAt": "2026-12-22T07:46:44.581374093Z",
     "templateType": "trip_b",
     "propertyId": "1933cb87-4a12-452a-a449-caec6adb1e52",
     "homepageId": "01a254be-be6b-75ec-bdf0-721d3dda2ba1"
@@ -2981,7 +2981,8 @@
                   ],
                   "blockId": "f6c5d197-e93b-4841-b2cc-f6bcc2a05aae",
                   "propertyId": "48698f16-0b91-4da3-9795-46afc46a7676",
-                  "propertyName": "가평 하이몽 애견 펜션"
+                  "propertyName": "가평 하이몽 애견 펜션",
+                  "domain": "himongpension.kr"
                 },
                 {
                   "order": 3,
